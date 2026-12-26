@@ -1,6 +1,7 @@
 (() => {
   "use strict";
   document.documentElement.classList.add("js");
+  const english = document.documentElement.lang === "en";
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const menu = document.querySelector(".menu-toggle");
@@ -8,13 +9,13 @@
   const closeMenu = () => {
     nav.classList.remove("menu-open");
     menu.setAttribute("aria-expanded", "false");
-    menu.setAttribute("aria-label", "Apri menu");
+    menu.setAttribute("aria-label", (english ? "Open menu" : "Apri menu"));
   };
   menu.addEventListener("click", () => {
     const open = menu.getAttribute("aria-expanded") !== "true";
     nav.classList.toggle("menu-open", open);
     menu.setAttribute("aria-expanded", String(open));
-    menu.setAttribute("aria-label", open ? "Chiudi menu" : "Apri menu");
+    menu.setAttribute("aria-label", open ? (english ? "Close menu" : "Chiudi menu") : (english ? "Open menu" : "Apri menu"));
   });
   nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (event) => {
@@ -143,7 +144,7 @@
     carouselDots.replaceChildren(...positions.map((position, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.setAttribute("aria-label", "Mostra " + position.name);
+      button.setAttribute("aria-label", (english ? "Show " : "Mostra ") + position.name);
       button.setAttribute("aria-controls", "hero-phones");
       button.setAttribute("aria-pressed", "false");
       button.addEventListener("click", () => goToDot(index));
