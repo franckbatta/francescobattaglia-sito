@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://francescobattaglia.app/sitemap.xml
