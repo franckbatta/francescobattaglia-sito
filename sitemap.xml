@@ -1,53 +1,723 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://francescobattaglia.app/assistenza</loc></url>
-  <url><loc>https://francescobattaglia.app/en/assistenza</loc></url>
-  <url><loc>https://francescobattaglia.app/en/</loc></url>
-  <url><loc>https://francescobattaglia.app/en/lemiespese/</loc></url>
-  <url><loc>https://francescobattaglia.app/en/lemiespese/privacy-ios</loc></url>
-  <url><loc>https://francescobattaglia.app/en/lemiespese/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/en/lemiespese/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/en/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/en/promemoriaquotidiani/</loc></url>
-  <url><loc>https://francescobattaglia.app/en/promemoriaquotidiani/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/en/promemoriaquotidiani/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/en/ricordapro/</loc></url>
-  <url><loc>https://francescobattaglia.app/en/ricordapro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/en/ricordapro/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/en/turnipro/</loc></url>
-  <url><loc>https://francescobattaglia.app/en/turnipro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/en/turnipro/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/</loc></url>
-  <url><loc>https://francescobattaglia.app/lemiespese/</loc></url>
-  <url><loc>https://francescobattaglia.app/lemiespese/privacy-ios</loc></url>
-  <url><loc>https://francescobattaglia.app/lemiespese/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/lemiespese/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/promemoriaquotidiani/</loc></url>
-  <url><loc>https://francescobattaglia.app/promemoriaquotidiani/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/promemoriaquotidiani/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/ricordapro/</loc></url>
-  <url><loc>https://francescobattaglia.app/ricordapro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/ricordapro/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/turnipro/</loc></url>
-  <url><loc>https://francescobattaglia.app/turnipro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/turnipro/terms</loc></url>
-  <url><loc>https://francescobattaglia.app/es/turnipro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/de/turnipro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/fr/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/fr/turnipro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/fr/lemiespese/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/fr/promemoriaquotidiani/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/fr/ricordapro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/fr/lemiespese/privacy-ios</loc></url>
-  <url><loc>https://francescobattaglia.app/es/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/es/lemiespese/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/es/promemoriaquotidiani/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/es/ricordapro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/es/lemiespese/privacy-ios</loc></url>
-  <url><loc>https://francescobattaglia.app/de/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/de/lemiespese/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/de/promemoriaquotidiani/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/de/ricordapro/privacy</loc></url>
-  <url><loc>https://francescobattaglia.app/de/lemiespese/privacy-ios</loc></url>
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://francescobattaglia.app/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/assistenza</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/assistenza"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/assistenza</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/assistenza"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/assistenza</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/assistenza"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/assistenza</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/assistenza"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/assistenza</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/assistenza"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/assistenza"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/lemiespese/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/lemiespese/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/lemiespese/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/lemiespese/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/lemiespese/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/lemiespese/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/lemiespese/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/lemiespese/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/lemiespese/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/lemiespese/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/lemiespese/privacy-ios</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/lemiespese/privacy-ios</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/lemiespese/privacy-ios</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/lemiespese/privacy-ios</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/lemiespese/privacy-ios</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/privacy-ios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/privacy-ios"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/lemiespese/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/lemiespese/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/lemiespese/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/lemiespese/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/lemiespese/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/lemiespese/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/lemiespese/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/promemoriaquotidiani/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/promemoriaquotidiani/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/promemoriaquotidiani/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/promemoriaquotidiani/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/promemoriaquotidiani/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/promemoriaquotidiani/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/promemoriaquotidiani/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/promemoriaquotidiani/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/promemoriaquotidiani/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/promemoriaquotidiani/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/promemoriaquotidiani/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/promemoriaquotidiani/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/promemoriaquotidiani/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/promemoriaquotidiani/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/promemoriaquotidiani/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/promemoriaquotidiani/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/promemoriaquotidiani/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/ricordapro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/ricordapro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/ricordapro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/ricordapro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/ricordapro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/ricordapro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/ricordapro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/ricordapro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/ricordapro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/ricordapro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/ricordapro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/ricordapro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/ricordapro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/ricordapro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/ricordapro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/ricordapro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/ricordapro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/turnipro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/turnipro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/turnipro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/turnipro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/turnipro/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/turnipro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/turnipro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/turnipro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/turnipro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/turnipro/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/privacy"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/turnipro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/en/turnipro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/fr/turnipro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/de/turnipro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/terms"/>
+  </url>
+  <url>
+    <loc>https://francescobattaglia.app/es/turnipro/terms</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://francescobattaglia.app/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francescobattaglia.app/en/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://francescobattaglia.app/fr/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://francescobattaglia.app/de/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francescobattaglia.app/es/turnipro/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://francescobattaglia.app/turnipro/terms"/>
+  </url>
 </urlset>

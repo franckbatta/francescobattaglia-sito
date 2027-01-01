@@ -423,3 +423,20 @@ footer { border-top:1px solid var(--line); }
 /* V3.1 — link leggibili nelle informative e nei termini. */
 .privacy-content section a { color:#2055b6; text-decoration:underline; overflow-wrap:anywhere; }
 .privacy-content section .contact-link { display:inline; margin:0; font-size:inherit; }
+
+/* V3.8 – selettore lingua su tutte le pagine, senza alterare la navigazione originale. */
+.language-menu { position:relative; margin-left:auto; flex:0 0 auto; border:0; z-index:25; }
+.language-menu summary { display:flex; gap:5px; justify-content:center; min-height:40px; padding:7px 11px; border:1px solid var(--line); border-radius:11px; background:#fff; color:var(--blue); font-size:12px; font-weight:700; white-space:nowrap; }
+.language-menu summary:hover { border-color:#a9c5fc; }
+.language-menu nav { position:absolute; top:calc(100% + 6px); right:0; min-width:154px; padding:6px; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow:0 12px 30px #132a5827; }
+.language-menu nav a,.language-menu nav span { display:block; padding:9px 11px; border-radius:7px; color:var(--ink); font-size:14px; white-space:nowrap; }
+.language-menu nav a:hover,.language-menu nav a:focus-visible { background:#edf2fd; }
+.language-menu nav span[aria-current] { color:var(--blue); font-weight:700; background:#edf2fd; }
+.language-menu::details-content { overflow:visible; transition:none; }
+.language-suggestion { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:12px; padding-block:12px; }
+.language-suggestion button { color:var(--muted); background:none; border:0; cursor:pointer; padding:8px; font:inherit; font-size:13px; text-decoration:underline; }
+.feature-language { margin:-12px 0 20px; }
+@media (max-width:700px) {
+  .language-menu summary { min-height:36px; padding:5px 8px; }
+  .language-suggestion { justify-content:center; }
+}

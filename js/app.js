@@ -1,7 +1,13 @@
 (() => {
   "use strict";
   document.documentElement.classList.add("js");
-  const english = document.documentElement.lang === "en";
+  const words = ({
+    it: {open: "Apri menu", close: "Chiudi menu", show: "Mostra "},
+    en: {open: "Open menu", close: "Close menu", show: "Show "},
+    fr: {open: "Ouvrir le menu", close: "Fermer le menu", show: "Afficher "},
+    de: {open: "Menü öffnen", close: "Menü schließen", show: "Anzeigen: "},
+    es: {open: "Abrir menú", close: "Cerrar menú", show: "Mostrar "}
+  })[document.documentElement.lang] || {open: "Open menu", close: "Close menu", show: "Show "};
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const menu = document.querySelector(".menu-toggle");
@@ -9,13 +15,13 @@
   const closeMenu = () => {
     nav.classList.remove("menu-open");
     menu.setAttribute("aria-expanded", "false");
-    menu.setAttribute("aria-label", (english ? "Open menu" : "Apri menu"));
+    menu.setAttribute("aria-label", words.open);
   };
   menu.addEventListener("click", () => {
     const open = menu.getAttribute("aria-expanded") !== "true";
     nav.classList.toggle("menu-open", open);
     menu.setAttribute("aria-expanded", String(open));
-    menu.setAttribute("aria-label", open ? (english ? "Close menu" : "Chiudi menu") : (english ? "Open menu" : "Apri menu"));
+    menu.setAttribute("aria-label", open ? words.close : words.open);
   });
   nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (event) => {
@@ -144,7 +150,7 @@
     carouselDots.replaceChildren(...positions.map((position, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.setAttribute("aria-label", (english ? "Show " : "Mostra ") + position.name);
+      button.setAttribute("aria-label", words.show + position.name);
       button.setAttribute("aria-controls", "hero-phones");
       button.setAttribute("aria-pressed", "false");
       button.addEventListener("click", () => goToDot(index));
