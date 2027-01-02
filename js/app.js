@@ -6,7 +6,8 @@
     en: {open: "Open menu", close: "Close menu", show: "Show "},
     fr: {open: "Ouvrir le menu", close: "Fermer le menu", show: "Afficher "},
     de: {open: "Menü öffnen", close: "Menü schließen", show: "Anzeigen: "},
-    es: {open: "Abrir menú", close: "Cerrar menú", show: "Mostrar "}
+    es: {open: "Abrir menú", close: "Cerrar menú", show: "Mostrar "},
+    pt: {open: "Abrir menu", close: "Fechar menu", show: "Mostrar "}
   })[document.documentElement.lang] || {open: "Open menu", close: "Close menu", show: "Show "};
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");

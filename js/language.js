@@ -15,7 +15,7 @@
   // Suggest the visitor's language on the root homepage, without redirecting
   // crawlers, shared links or users who explicitly chose a language.
   if (!["/", "/index.html"].includes(location.pathname) || location.hash) return;
-  const available = ["it", "en", "fr", "de", "es"];
+  const available = ["it", "en", "fr", "de", "es", "pt"];
   const preference = load();
   const detected = (navigator.languages || [navigator.language])
     .map(x => String(x).toLowerCase().split("-")[0]).find(x => available.includes(x));
@@ -25,7 +25,8 @@
     en: ["Read this site in English", "Continue in Italian"],
     fr: ["Voir le site en français", "Continuer en italien"],
     de: ["Website auf Deutsch lesen", "Auf Italienisch bleiben"],
-    es: ["Ver el sitio en español", "Continuar en italiano"]
+    es: ["Ver el sitio en español", "Continuar en italiano"],
+    pt: ["Ver o site em português", "Continuar em italiano"]
   };
   const labels = texts[language];
   if (!labels) return;
